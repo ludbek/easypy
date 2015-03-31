@@ -125,10 +125,11 @@ def run_easypy_task(argv):
             raise TaskNotAvailable(task)
         cli.dispatch(prepare_args(argv, 'easypy'))
 
-def router(argv):
+def router():
     """
     Dispatch to appropriate task.
     """
+    argv = sys.argv
     if len(argv) == 2 and argv[1] in ['-a', '--all']:
         display_tasks_everywhere()
         return
