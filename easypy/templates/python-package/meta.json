@@ -1,0 +1,11 @@
+{
+    "name" : "$project_name",
+    "version" : "",
+    "description" : "",
+    "requirements" : {
+        "common": [],
+        "dev": [],
+        "test": [],
+        "prod": []
+    }
+}
